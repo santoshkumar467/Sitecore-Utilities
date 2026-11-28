@@ -20,3 +20,5 @@ I built a reusable Sitecore Content Hub external component that warns people whe
 
 Setup, configuration and troubleshooting: [ContentHub-C2PA-Warning/README.md](ContentHub-C2PA-Warning/README.md)
 --------------------------------------------------------------------------------------------------------------------
+## License
+MIT. See [LICENSE](LICENSE).
