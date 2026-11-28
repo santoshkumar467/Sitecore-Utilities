@@ -219,6 +219,9 @@ npx vitest run
 
 ## Limitations
 
+## License
+
+MIT. See [LICENSE](LICENSE).
 - It checks that a digital source type **exists**. It does not verify the signature or the signer's trust. Content Hub stores validation details too, so treating an untrusted manifest as "unverified" is a natural extension.
 - It works on the **asset details page**, because that is where the asset id comes from.
 - One instance per page (the host element has a fixed id, `c2pa-warning`).
