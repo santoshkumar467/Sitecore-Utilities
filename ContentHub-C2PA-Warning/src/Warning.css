@@ -1,0 +1,94 @@
+/* ─── C2PA / AI-label warning ──────────────────────────────────────────────────
+   Every colour and size can be changed with the CSS custom properties below, for example from
+   the page or from your design system:  :root { --c2pa-warning-surface: var(--my-token); }
+   The value after each comma is the default.
+
+   The alert is also copied into Content Hub's download dialogs (DownloadPopupWarning.ts), where
+   the dialog's own CSS competes with these rules, so the layout properties use !important.
+   Width is left alone on purpose: the dialog copy sets width and side margins inline.
+
+   Custom properties:
+     --c2pa-warning-surface, --c2pa-warning-border, --c2pa-warning-text, --c2pa-warning-icon
+     --c2pa-warning-radius, --c2pa-warning-gap, --c2pa-warning-padding-x, --c2pa-warning-padding-y
+     --c2pa-warning-margin-bottom, --c2pa-warning-font-size, --c2pa-warning-font-weight-bold
+     --c2pa-warning-icon-gap  (space between the value and the small icon) */
+
+.aiWarning-banner {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  gap: var(--c2pa-warning-gap, 12px) !important;
+  box-sizing: border-box !important;
+  width: 100%;
+  margin-bottom: var(--c2pa-warning-margin-bottom, 16px) !important;
+  padding: var(--c2pa-warning-padding-y, 12px) var(--c2pa-warning-padding-x, 16px) !important;
+  background: var(--c2pa-warning-surface, #fff6db) !important;
+  border: 1px solid var(--c2pa-warning-border, #fabb00) !important;
+  border-radius: var(--c2pa-warning-radius, 8px) !important;
+}
+
+.aiWarning-icon {
+  flex: 0 0 24px !important;
+  width: 24px !important;
+  height: 24px !important;
+  margin: 0 !important;
+  color: var(--c2pa-warning-icon, #997300) !important;
+}
+
+/* 16px variant, used next to the "Created With AI" value (see FieldWarningIcon.tsx) */
+.aiWarning-icon.aiWarning-icon--small {
+  flex: 0 0 16px !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Wrapper of the icon placed next to the "Created With AI" value */
+.aiWarning-fieldIcon {
+  display: inline-flex !important;
+  align-items: center !important;
+  vertical-align: middle !important;
+  margin-left: var(--c2pa-warning-icon-gap, 8px) !important;
+  color: var(--c2pa-warning-icon, #997300) !important;
+}
+
+/* ─── Text ─────────────────────────────────────────────────────────────────── */
+
+.aiWarning-textContent {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  flex: 1 1 auto !important;
+  gap: 2px;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+
+.aiWarning-title {
+  font-size: var(--c2pa-warning-font-size, 14px) !important;
+  font-weight: var(--c2pa-warning-font-weight-bold, 700) !important;
+  color: var(--c2pa-warning-text, #523d00) !important;
+  line-height: 20px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+
+.aiWarning-body {
+  font-size: var(--c2pa-warning-font-size, 14px) !important;
+  font-weight: 400 !important;
+  color: var(--c2pa-warning-text, #523d00) !important;
+  line-height: 20px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+  overflow-wrap: break-word !important;
+}
+
+/* The uploader login */
+.aiWarning-body strong {
+  font-weight: var(--c2pa-warning-font-weight-bold, 700) !important;
+}

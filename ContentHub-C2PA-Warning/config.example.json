@@ -1,0 +1,19 @@
+{
+  "aiLabelStartDate": "2023-01-01",
+  "createdWithAiProperty": "CreatedWithAI",
+  "yesIdentifier": "",
+  "noIdentifier": "",
+
+  "state1Title": "Created with AI not set",
+  "state1BodyWithLogin": "Ask the uploader, {login}, if this asset was made with AI. Assets made with AI may need an AI label or watermark.",
+  "state1BodyWithoutLogin": "Ask the uploader if this asset was made with AI. Assets made with AI may need an AI label or watermark.",
+
+  "state2Title": "Made with AI, no Content Credentials",
+  "state2BodyWithLogin": "Ask the uploader, {login}, if this asset has an AI label or watermark before you use it.",
+  "state2BodyWithoutLogin": "Ask the uploader if this asset has an AI label or watermark before you use it.",
+
+  "downloadDialogs": [
+    { "triggerSelector": "span[data-testid=\"all-download-options\"]", "headingId": "Alldownloadoptions" },
+    { "triggerSelector": "span[data-testid=\"custom-download\"]", "headingId": "Customdownload" }
+  ]
+}

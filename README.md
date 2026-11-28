@@ -12,3 +12,11 @@ I created a lightweight FastAPI-based Python script that demonstrates how to int
 
 By sharing this script publicly, I contributed a simple but valuable building block that helps the community jumpstart AI-driven chatbot implementations without building the backend wiring from scratch.
 --------------------------------------------------------------------------------------------------------------------
+
+# Content Hub C2PA / AI-label warning (ContentHub-C2PA-Warning)
+As part of my article “Warn Before You Download: Flagging Missing AI Labels and Content Credentials (C2PA) in Sitecore Content Hub”
+- https://learning-sitecore.blogspot.com/2026/11/sitecore-content-hub-dam-c2pa-ai-label-warning.html
+I built a reusable Sitecore Content Hub external component that warns people when an asset's "Created With AI" label is missing, or says Yes but the file carries no C2PA Content Credentials. It shows on the asset details page, in the "All download options" and "Custom download" dialogs, and as a small icon next to the field value.
+
+Setup, configuration and troubleshooting: [ContentHub-C2PA-Warning/README.md](ContentHub-C2PA-Warning/README.md)
+--------------------------------------------------------------------------------------------------------------------
