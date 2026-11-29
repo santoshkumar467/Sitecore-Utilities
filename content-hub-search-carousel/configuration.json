@@ -1,0 +1,24 @@
+{
+  "identifiers": ["<component-identifier>"],
+  "description": "Search Carousel - wraps the OOTB Search component in a Swiper carousel",
+  "controlName": "Custom.Controls.SearchCarousel",
+  "reactscriptfilename": "SearchCarousel.js",
+  "scriptassetidentifier": "Custom.Controls.SearchCarousel",
+  "configPerEnvironment": [
+    {
+      "environment": "DEV",
+      "config": {
+        "searchIdentifier": "<ootb-search-component-identifier>",
+        "title": "Recently added",
+        "viewAllUrl": "/assets",
+        "viewAllLabel": "View all",
+        "slidesPerView": "6",
+        "maxItems": "20",
+        "cardWidth": "172",
+        "cardHeight": "285",
+        "definitionName": "M.Asset",
+        "emptyMessage": "No results"
+      }
+    }
+  ]
+}

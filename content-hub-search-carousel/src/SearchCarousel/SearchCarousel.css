@@ -1,0 +1,150 @@
+/*
+ * Theming: override these custom properties on a parent element
+ * (or edit the defaults) to restyle the carousel.
+ */
+.sc-container {
+    --sc-accent: #1d4ed8;
+    --sc-title-color: #111827;
+    --sc-link-color: #1d4ed8;
+    --sc-muted: #6b7280;
+    --sc-bullet-border: #9ca3af;
+    --sc-nav-color: #111827;
+    --sc-nav-size: 18px;
+    --sc-bullet-size: 16px;
+
+    overflow: hidden;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ---------- Header ---------- */
+
+.sc-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.sc-title {
+    color: var(--sc-title-color);
+    margin: 0;
+    font-size: 24px;
+}
+
+.sc-view-all {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--sc-link-color);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* ---------- Loading / empty ---------- */
+
+.sc-status {
+    width: 100%;
+    min-height: var(--sc-card-height, 285px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--sc-muted);
+    font-size: 14px;
+}
+
+/* ---------- Slides & cards ---------- */
+
+.sc-swiper {
+    position: relative;
+}
+
+.sc-swiper .swiper-slide {
+    width: auto !important;
+    height: auto;
+    display: flex;
+    align-items: stretch;
+    box-sizing: border-box;
+}
+
+/* The moved OOTB card fills the slide at a fixed, configurable size. */
+.sc-swiper .sc-slide > * {
+    width: var(--sc-card-width, 172px) !important;
+    height: var(--sc-card-height, 285px) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+}
+
+.sc-swiper .swiper-slide a {
+    position: relative;
+    z-index: 1;
+}
+
+/* ---------- Navigation ---------- */
+
+.sc-swiper .swiper-button-next,
+.sc-swiper .swiper-button-prev {
+    width: var(--sc-nav-size) !important;
+    height: var(--sc-nav-size) !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    z-index: 20;
+    top: auto !important;
+    bottom: 0 !important;
+    margin-top: 0 !important;
+    transform: none !important;
+    padding-top: 18px;
+}
+
+.sc-swiper .swiper-button-next::after,
+.sc-swiper .swiper-button-prev::after {
+    font-size: 12px !important;
+    font-weight: 700;
+    color: var(--sc-nav-color);
+}
+
+.sc-swiper .swiper-button-prev {
+    left: calc(50% - 60px);
+}
+
+.sc-swiper .swiper-button-next {
+    right: calc(50% - 60px);
+}
+
+.sc-swiper .swiper-button-disabled {
+    opacity: 0 !important;
+    pointer-events: none;
+}
+
+/* ---------- Pagination ---------- */
+
+.sc-swiper .swiper-pagination {
+    position: relative !important;
+    width: auto !important;
+    margin-top: 18px;
+    bottom: auto !important;
+}
+
+.sc-swiper .swiper-pagination-bullet {
+    background: #fff;
+    border: 2px solid var(--sc-bullet-border);
+    width: var(--sc-bullet-size);
+    height: var(--sc-bullet-size);
+    opacity: 1;
+    box-sizing: border-box;
+    border-radius: 50%;
+}
+
+.sc-swiper .swiper-pagination-bullet-active {
+    border-width: 5px;
+    border-color: var(--sc-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sc-swiper .swiper-wrapper {
+        transition-duration: 0ms !important;
+    }
+}
